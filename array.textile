@@ -5,7 +5,9 @@ use array to get an array from the arguments variable that functions create.
 h1. usage
 
 <pre>
-<code>var myFn = function () {
+<code>(function () {
+
+var my_fn = function () {
 
     // all functions get a var called arguments made for them. 
 	// arguments looks like an array, but isnt. 
@@ -22,9 +24,9 @@ h1. usage
 
     arguments.push('e') // throws an error!
 };
-myFn('a','b','c');
-</code>
-</pre>
+my_fn('a','b','c');
+
+})();</code></pre>
 
 h1. details
 

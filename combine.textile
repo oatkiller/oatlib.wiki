@@ -1,25 +1,18 @@
-h1. description
-
 copy all the instance properties of an object onto another object
 
-h1. usage
+<pre><code>(function () {
 
-<pre>
-<code>(function () {
+var obj1 = {}; // an empty object
+var obj2 = {
+	width: 1,
+	height: 1	
+};
 
-	var obj1 = {}; // an empty object
-	var obj2 = {
-		width: 1,
-		height: 1	
-	};
+o.combine(obj1,obj2); // returns obj1
 
-	o.combine(obj1,obj2); // returns obj1
-
-	// obj1 has gained all the properties of obj2;
-	obj1; // {width: 1, height: 1}
+// obj1 has gained all the properties of obj2;
+obj1; // {width: 1, height: 1}
 	
 })();</code></pre>
-
-h1. details
 
 this does not copy properties from object's prototypes. to do that, use [[super_combine]]!

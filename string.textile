@@ -9,7 +9,9 @@ h1. usage
 	var domain = 'http://oatlab.com/',
 	version = '2';
 	
-	var myString = string(domain,'oatlib/v',version); // returns http://oatlab.com/oatlib/v2. but only made a single copy in memory during evaluation. 
+	// returns http://oatlab.com/oatlib/v2. but only made a 
+	// single copy in memory during evaluation. 
+	var myString = o.string(domain,'oatlib/v',version); 
 	
 })();</code></pre>
 

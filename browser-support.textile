@@ -1,0 +1,7 @@
+at this time everything is supported on only
+
+current version of ie6
+current version of ie7
+current version of ie8
+current version of firefox
+current version of safari

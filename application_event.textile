@@ -1,0 +1,19 @@
+This is a simple construct for event driven programming.
+
+<pre><code>(function () {
+	var my_event = o.application_event(); // create a new application_event instance
+	my_event.subscribe(function (payload) { // subscribe your function to the event. whenever the event is fired, this fn will be called
+		alert('my event has fired, passing payload: ' + payload); // do something cool
+	});
+
+	o.dom.event.add_listener(document,'click',function (e) { // alert the tag name of the clicked element any time the body is clicked
+		var tag_name = o.dom.event.get_target(e).tagName;
+		tag_name && my_event.fire(tag_name);
+	});
+
+	o.dom.event.add_listener(document,'keypress',function (e) { // alert the key pressed any time a key is pressed
+		var key = o.dom.event.get_key(e).key;
+		key && my_event.fire(key);
+	});
+})();</code></pre>
+	

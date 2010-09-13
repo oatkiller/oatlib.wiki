@@ -1,6 +1,10 @@
 h1. description
 
-use each to run a function on each item in an array. the function gets for its params the item, its index, and the array
+use each to run a function on each item in an array. the function gets for its params the item, its index, and the array.
+
+you can use this function in the take form to operate on non-array objects.
+
+your iterator function can return o.each_break to break the iteration
 
 h1. usage
 

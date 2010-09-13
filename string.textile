@@ -1,18 +1,10 @@
-h1. description
-
-use string to build strings in a memory and computation-count efficient way
-
-h1. usage
+built a string without making lots of copies through concatenation
 
 <pre><code>(function () {
-	
-	var domain = 'http://oatlab.com/',
-	version = '2';
-	
-	// returns http://oatlab.com/oatlib/v2. but only made a 
-	// single copy in memory during evaluation. 
-	var myString = o.string(domain,'oatlib/v',version); 
-	
+
+o.string('a','b','c','d'); // makes only 1 copy in memory, i guess
+'a' + 'b' + 'c'; // makes at least 3 copies in memory
+
 })();</code></pre>
 
 h1. more

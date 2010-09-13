@@ -1,6 +1,7 @@
 memoizing is an old concept. google it
 
 <pre><code>(function () {
+
 // this will cache the returns from the fn in my_cached_ajax_responses
 
 var my_cached_ajax_responses = {},

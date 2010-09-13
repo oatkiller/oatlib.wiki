@@ -1,0 +1,10 @@
+invoke takes an fn, and calls it. any extra params you pass invoke will be passed into the fn it invokes.
+
+<pre><code>(function () {
+var my_fn = function (a,b) {
+	return a + b;
+};
+
+// returns 7, the same as my_fn(3,4);
+o.invoke(my_fn,3,4));
+})();</code></pre>

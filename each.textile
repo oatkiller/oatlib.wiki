@@ -13,5 +13,23 @@ h1. usage
 
 	alert(n); 
 });
+
+// you can also use it on objects that aren't arrays
+o.each({
+	name: 'Robert',
+	age: 23,
+	food: 'peanut butter'
+},function (element,property_name,obj) {
+	alert(property_name + ': ' + element);
+});
+
+// you can break the loop by returning the special
+// o.each_break object;
+[1,2,3][o.each](function (number) {
+	if (number === 2) {
+		// the each will stop iterating now
+		return o.each_break;
+	}
+});
 	
 })();</code></pre>

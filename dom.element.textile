@@ -1,0 +1,8 @@
+use element to get an element by id.
+
+<pre><code>(function () {
+	
+// gets an element with id of 'my_elemen_id' from the document
+var my_element = o.dom.element('my_element_id');
+	
+})();</code></pre>

@@ -6,6 +6,10 @@ h1. usage
 
 <pre><code>(function () {
 	
-	['a','b','c'][o.indexOf]('b'); // returns 2
+	['a','b','c'][o.indexOf]('b'); // returns 1
 	
 })();</code></pre>
+
+h1. details
+
+this uses the same api and algorithm as mozillas native implementation. if the client is mozilla or has a native implementation, oatlib will use that instead, since c is faster to execute than javascript at this time :( :( :(

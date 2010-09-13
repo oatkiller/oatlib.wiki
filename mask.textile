@@ -1,0 +1,23 @@
+h1. description
+
+pass mask an object. it returns a new object with the passed object in its prototype
+
+h1. usage
+
+<pre><code>(function () {
+	
+	var myObj = {
+		width: 20,
+		height: 10
+	};
+	
+	var myMaskedObj = o.mask(myObj);
+	
+	myMaskedObj.width; // 20
+	myMaskedObj.height; // 10
+	myMaskedObj.height = 30;
+	myObj.height; // 10
+	delete myMaskedObj.height;
+	myMaskedObj.height; // 10
+	
+})();</code></pre>

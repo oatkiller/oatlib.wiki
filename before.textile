@@ -1,0 +1,18 @@
+before is best explained by code:
+
+<pre><code>(function () {
+
+// define submit the form as a function that 
+// submits your form, but first confirms with the user. 
+var submit_the_form = function () {
+	my_form.submit();
+// use o.curry to turn a call into window.confirm into 
+// a function that calls window.confirm with 'are you sure?'
+}[o.before](confirm[o.curry]('are you sure?'));
+
+// the users sees a confirm box. if they OK it, the form is submitted, otherwise not
+submit_the_form();
+
+})();</code></pre>
+
+before lives on the function prototype. call it passing another function. it returns a function that wraps the first function with the second. if the second function returns truthy, the first function is called.

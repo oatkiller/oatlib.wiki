@@ -1,7 +1,8 @@
 are_same compares passed arguments and returns true if they are 'the same'. The same means different things for different arguments. Its not the same as == or ===. 
 	
 <pre><code>(function () {
-// these are the exactly the same. anything the compares the same with === is the same in are_same
+// these are the exactly the same. 
+// anything the compares the same with === is the same in are_same
 o.are_same(1,1); // true. 
 
 // you can compare lots of parameters.

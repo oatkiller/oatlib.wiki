@@ -1,6 +1,7 @@
-h1. usage
+Find acts on an object or array. it iterates over each element, testing them with a fn you provide. find returns the first element that passes the test:
 
 <pre><code>(function () {
+	// find the tea object
 	[
 	{name: 'apple', type: 'fruit'},
 	{name: 'banana', type: 'fruit'},

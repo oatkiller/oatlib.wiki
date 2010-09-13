@@ -1,7 +1,7 @@
-h1. usage
+Filter acts on an array or object and takes a fn as a test. it returns a new object or array containing only the elements that passed the test
 
 <pre><code>(function () {
-	[1,2,3,4][o.find](function (i) {
+	[1,2,3,4][o.filter](function (i) {
 		return i % 2;
 	});
 	// returns a new array [1,3];

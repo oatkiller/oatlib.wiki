@@ -1,0 +1,23 @@
+get an array from a collection of nodes like you'd get from .childNodes or getElementsByTagName etc
+
+<pre><code>(function () {
+
+var my_div = document.createElement('div');
+my_div.innerHTML = '<span>hi</span><p>a para</p>';
+
+// throws an error
+my_div.childNodes.push() // error, can't push childNodes because its not an array
+
+
+// get an array from those child nodes
+var my_child_nodes = o.dom.array(my_div.childNodes);
+
+// now this works because my_child_nodes is an array
+my_child_nodes.push('anything');
+
+// my_child_nodes isn't live
+my_div.innerHTML = '';
+
+my_child_nodes[0]; // still has nodes. this is the span
+
+})();</code></pre>

@@ -8,7 +8,8 @@ h1. usage
 	
 [1,2,3][o.each](function (number,index,my_array) {
 	// this will be 1, then 2, then 3. 
-	/// this is different than a for loop in that it runs an fn each time, so closure happens
+	// this is different than a for loop in that 
+	// it runs an fn each time, so closure happens
 
 	alert(n); 
 });

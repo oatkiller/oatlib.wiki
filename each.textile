@@ -7,14 +7,14 @@ h1. usage
 <pre><code>(function () {
 	
 	// get an array of all the div nodes in the document
-	var divs = o.[[domarray]](document.getElementsByTagName('div'));
+	var divs = o.domarray(document.getElementsByTagName('div'));
 	
 	// get a reference to the fade function
 	var fade = o.fade;
 	
 	// fade them all out
-	divs[o.each](function (div) {
+	divs[o.each](function (div) {		
 		fade(div);
 	});
-
+	
 })();</code></pre>

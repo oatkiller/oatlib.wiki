@@ -3,6 +3,6 @@ does the same as [[dom.fragment]] accept you pass it one node and get back a sin
 <pre><code>(function () {
 	
 // returns the div
-var my_div = o.dom.node('<div id="my_div"><a href="#" title="my link">asdf</a>blah </div>');
+var my_div = o.dom.node('<div id="my_div"><a href="#" title="my link">asdf</a>foo</div>');
 	
 })();</code></pre>

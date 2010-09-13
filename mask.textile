@@ -24,4 +24,4 @@ h1. usage
 
 h1. details
 
-use this if you need to add or change properties on an object that has readonly members, such as document or an event object passed to an event handler.
+you can virtually augment an object using mask. 

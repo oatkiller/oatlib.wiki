@@ -1,0 +1,60 @@
+h1. Variable naming
+
+* Name your vars like_this not likeThis.
+* unless its an exact copy of a JavaScript 1.6+ method from MDC or something else like that and that fn is named differently
+
+h1. Brace Style
+
+Use 1TBS http://en.wikipedia.org/wiki/Indent_style#Variant:_1TBS
+
+h1. Whitespace
+
+maximum consecutive new line chars is 1
+
+h1. Files
+
+put each function in a file of its own when possible. name the file the same thing as the method in it
+
+h1. var
+
+Try and use var as little as makes sense. Saves bytes an makes you think over what you're doing. i think?
+
+h1. functions
+
+* don't use named function declarations. http://yura.thinkweb2.com/named-function-expressions/
+* declare all functions like this
+
+<pre><code>
+
+// leave a space between the identifier 'function' and the following paren.
+// leave a space between the ) and the {
+var my_fn = function () { ... };
+
+</code></pre>
+
+* when you execute functions, don't leave a space between the fn identifier and the first (
+* don't put spaces between params or commas
+* you can use line breaks and tabs tho
+
+<pre><code>
+
+// like this
+my_fn(1,2,3);
+
+// not this
+my_fn(1, 2, 3);
+
+</code></pre>
+
+h1. Infix operators
+* put a space on either side of any infix operators except . (i think.)
+
+h1. use ===, not ==
+
+h1. use ' not "
+
+i like to use " for attributes in markup
+
+h1. ;
+
+always use ;

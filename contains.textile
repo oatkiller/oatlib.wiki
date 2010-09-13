@@ -1,0 +1,7 @@
+<pre><code>(function () {
+	[1,2,3][o.contains](1); // true. the array [1,2,3] has 1 as an element
+	[1,2,3,4][o.contains](0); // false, 0 isnt one of the elements of the array
+	[1,2,3,4][o.contains](1,2); // true. contains can take multiple params
+	[1,2,3,4][o.contains](0,1); // false. 0 and 1 both would have to be elements in order for contains to be true
+	['1',2,3][o.contains](1); // false. i always use === to compare.
+})();</code></pre>

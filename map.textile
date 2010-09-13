@@ -1,0 +1,3 @@
+same as https://developer.mozilla.org/en/Core_JavaScript_1.5_Reference/Global_Objects/Array/map
+
+only diff is that mine works on non arrays also

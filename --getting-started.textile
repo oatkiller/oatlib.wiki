@@ -1,10 +1,13 @@
-h1. welcome
+h1. how to build
 
-thanks for checking out oatlib. I'm on version 2 as of june 2009. use oatlib instead of, or along side other javascript libraries. its pretty good.
+you'll need java and ruby and rake and sprockets.
+have java and ruby in your path.
+go to the root of oatlib source and
 
-h2. advantages
+<pre><code>$ rake</code></pre>
 
-* small (oatlib is actually small, no kidding)
-* build just the functions you want into your dist.
+that will build all the source. build tests for all the source, and a minify the source (minifying will also check syntax as a side effect).
 
-unlike other libraries where you get all or nothing, and unlike other libraries where you get to pick modules, in oatlib you get only the functions you need. so its better
+open dist/tests/index.html in a browser. check that all unit tests pass.
+
+copy oatlib.debug.js to your development environment. begin building things using oatlib.

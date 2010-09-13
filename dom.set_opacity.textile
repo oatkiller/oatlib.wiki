@@ -1,0 +1,9 @@
+set opacity on an element. takes a number between 0 and 10
+
+(function () {
+
+o.dom.set_opacity(document.body,1); // the body is really hard to see now
+
+o.dom.set_opacity(document.body,8); // the body is almost opaque
+
+})();

@@ -1,0 +1,22 @@
+<pre><code>(function () {
+var count = 0, obj = {'0': undefined, '1': undefined, '2': undefined}, property_name;
+for (property_name in obj) {
+	if (obj.hasOwnProperty(property_name)) {
+		count++;
+	}
+}
+count; // 3
+
+var iterate_count = 0;
+
+count = 0; obj = [undefined,undefined,undefined];
+for (property_name in obj) {
+	iterate_count++; // ie doesnt even iterate the 3 members. just properties it can see from Array.prototype!!!!!!!!!!!!!
+	if (obj.hasOwnProperty(property_name)) {
+		count++;
+	}
+}
+count; // 3 in ff, 0 in ie
+interate_count; // same as Array.prototype.length in IE. same as Array.prototype.length + obj.length in FF (correct)
+
+})();</code></pre>

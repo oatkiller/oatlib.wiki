@@ -1,0 +1,11 @@
+h1. description
+
+taken from mozillas wobsite. this lives on array prototype and has a bad naming scheme in honor of mozilla. use it to brute force calculate the index of an element in an array.
+
+h1. usage
+
+<pre><code>(function () {
+	
+	['a','b','c'][o.indexOf]('b'); // returns 2
+	
+})();</code></pre>

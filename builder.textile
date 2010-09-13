@@ -3,6 +3,7 @@ h1. description
 builder takes one or more objects to act as prototypes. it returns a fn which takes an object initializer and returns an instance with the properties from the object initializer and the prototypes in its scope resolution chain
 
 h1. usage
+
 <pre>
 <code>(function () {
 	var mamal = {

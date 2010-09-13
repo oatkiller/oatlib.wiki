@@ -1,0 +1,1 @@
+same as this https://developer.mozilla.org/En/Core_JavaScript_1.5_Reference/Global_Objects/Array/Reduce

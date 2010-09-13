@@ -1,1 +1,10 @@
-write some code
+h1. welcome
+
+thanks for checking out oatlib. I'm on version 2 as of june 2009. use oatlib instead of, or along side other javascript libraries. its pretty good.
+
+h2. advantages
+
+* small (oatlib is actually small, no kidding)
+* build just the functions you want into your dist.
+
+unlike other libraries where you get all or nothing, and unlike other libraries where you get to pick modules, in oatlib you get only the functions you need. so its better

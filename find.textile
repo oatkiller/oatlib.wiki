@@ -1,8 +1,13 @@
 h1. usage
 
 <pre><code>(function () {
-	[1,2,3,4][o.find](function (i) {
-		return i % 2;
+	[
+	{name: 'apple', type: 'fruit'},
+	{name: 'banana', type: 'fruit'},
+	{name: 'lemonade', type: 'beverage'},
+	{name: 'tea', type: 'beverage'}
+	][o.find](function (edible) {
+		return edible.type === 'fruit';
 	});
-	// returns a new array [1,3];
+	// returns a new array [{name: 'apple', type: 'fruit'},{name: 'banana', type: 'fruit'}];
 })();</code></pre>

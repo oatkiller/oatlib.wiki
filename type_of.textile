@@ -1,0 +1,1 @@
+same as typeOf from http://javascript.crockford.com/remedial.html except that it detects node's also as 'node' and has a bug fix for Safari

@@ -1,1 +1,7 @@
+Roy Quader (cupidcube.com) for dealing with me
+Dan (http://www.danielstapleton.com/) for help testing lots of boring stuff
 Trinithis (@freenode) for help with are_same / deepEq
+prototype.js people for building that library
+yui people for building that library
+Douglas Crockford for writing a lot of stuff about js that i like to read
+Yahoo for making YUI Theatre which is good

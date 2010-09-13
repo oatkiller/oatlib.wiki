@@ -1,14 +1,10 @@
-h1. description
-
 remove the last element from an array. return the array
 
-h1. usage
+<pre><code>(function () {
 
-<pre>
-<code>(function () {
-	var my_ra = [1,2,3];
-	my_ra.length; // returns 3
-	my_ra[o.chop](); // returns my_ra (which is now: [1,2])
-	my_ra.length; // returns 2
-})();</code>
-</pre>
+var my_ra = [1,2,3];
+my_ra.length; // returns 3
+my_ra[o.chop](); // returns my_ra (which is now: [1,2])
+my_ra.length; // returns 2
+
+})();</code></pre>

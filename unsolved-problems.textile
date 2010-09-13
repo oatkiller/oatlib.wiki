@@ -1,3 +1,4 @@
 # no way to include some of the event abstractors
 # no way to do russian doll DRYily
 # no way to have an object at o.inject and [][o.inject] easily. the current way isnt DRY and is error prone!
+# cant figure out how to build a good delegate function

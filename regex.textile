@@ -1,0 +1,7 @@
+takes a pattern string and flags string, exactly like the regex construtor. returns a new regex
+
+<pre><code>(function () {
+
+o.regex('asdf','i'); // same a new RegExp('asdf','i');
+
+})();</code></pre>

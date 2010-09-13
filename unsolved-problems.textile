@@ -1,6 +1,1 @@
 # no way to include some of the event abstractors
-# no way to do russian doll DRYily
-# no way to have an object at o.inject and [][o.inject] easily. the current way isnt DRY and is error prone!
-# cant figure out how to build a good delegate function
-# how to namespace private helper methods for the sake of unit testing / tdd
-# should $$_ be auto var'd at the top?

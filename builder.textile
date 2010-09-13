@@ -13,7 +13,6 @@ h1. usage
 			// do some sleepin
 		}
 	};
-
 	var cat = {
 		claw: function () {
 			// ouch
@@ -22,27 +21,27 @@ h1. usage
 			// dont be fooled, cats are eval
 		}
 	};
-
+	
 	var cat_builder = o.builder(mamal,cat);
-
+	
 	var leroy_the_cat = cat_builder({
 		name: 'leroy',
 		age: 3
 	});
-
+	
 	var simeon_the_black_cat = cat_builder({
 		name: 'simeon',
 		color: 'black'
 	});
-
+	
 	leroy_the_cat.sleep(); // it can sleep cause sleep is in its __proto__
 	leroy_the_cat.eat(); // leroys got that part too
 	leroy_the_cat.name; // returns 'leroy';
-
+	
 	simeon_the_black_cat.sleep(); // simeon can sleep cause hes got the same proto
 	simeon_the_black_cat.color; // returns 'black'
-
-})()</code>
+	
+})();</code>
 </pre>
 
 h1. details

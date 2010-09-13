@@ -1,0 +1,11 @@
+qname adds a namespace to a string for use in objects.
+
+<pre><code>(function () {
+
+// 'http://oatlab.com/oatlib/v2:::my_property_name'
+var my_property_name = o.qname('my_property_name');
+
+// this won't collide with any other scripts
+document.body[my_property_name] = 'my data';
+
+})();</code></pre>

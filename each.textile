@@ -10,7 +10,7 @@ h1. usage
 
 <pre><code>(function () {
 	
-[1,2,3][o.each](function (number,index,my_array) {
+[1,2,3][o.each](function (n,index,my_array) {
 	// this will be 1, then 2, then 3. 
 	// this is different than a for loop in that 
 	// it runs an fn each time, so closure happens
@@ -29,8 +29,8 @@ o.each({
 
 // you can break the loop by returning the special
 // o.each_break object;
-[1,2,3][o.each](function (number) {
-	if (number === 2) {
+[1,2,3][o.each](function (n) {
+	if (n === 2) {
 		// the each will stop iterating now
 		return o.each_break;
 	}

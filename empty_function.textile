@@ -1,5 +1,7 @@
 empty_function is a function that does nothing
 
 <pre><code>(function () {
+
 o.empty_function(); // nothing happened...
+
 })();</code></pre>

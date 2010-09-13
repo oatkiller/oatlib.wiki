@@ -1,20 +1,16 @@
-h1. description
-
 return a function that does the same as the original but with some arguments baked in.
-
-h1. usage
 
 <pre><code>(function () {
 
-	// a function that takes two parameters and returns the sum of them.
-	var add = function (a,b) {
-		return a + b;
-	};
+// a function that takes two parameters and returns the sum of them.
+var add = function (a,b) {
+	return a + b;
+};
 
-	// a function that takes 1 parameter and returns it summed with 4
-	var add4 = add[o.curry](4);
+// a function that takes 1 parameter and returns it summed with 4
+var add4 = add[o.curry](4);
 
-	add(1,2); // returns 3
-	add4(1); // returns 5
+add(1,2); // returns 3
+add4(1); // returns 5
 
 });</code></pre>

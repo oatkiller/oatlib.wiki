@@ -1,0 +1,1 @@
+update lets you change all the properties in an object out with the properties in another object. it uses combine internally, but empties out the object first.

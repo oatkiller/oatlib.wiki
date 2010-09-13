@@ -13,3 +13,7 @@ h1. usage
 h1. details
 
 this uses the same api and algorithm as mozillas native implementation. if the client is mozilla or has a native implementation, oatlib will use that instead, since c is faster to execute than javascript at this time :( :( :(
+
+h1. more
+
+"mozillas page about indexOf":https://developer.mozilla.org/En/Core_JavaScript_1.5_Reference/Objects/Array/IndexOf

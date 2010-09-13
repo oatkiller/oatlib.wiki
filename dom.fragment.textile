@@ -1,0 +1,11 @@
+pass it a string and you get back the nodes in a document fragment.
+
+<pre><code>(function () {
+
+// create a fragment from a string of markup
+var my_fragment = o.dom.fragment('a node <strong>nodes</strong> <p>node</p>');
+
+// you can append my_fragment like it was a single node
+document.body.appendChild(my_fragment);
+
+})();</code></pre>

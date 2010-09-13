@@ -1,0 +1,15 @@
+h1. description
+
+save bytes when throwing basic errors
+
+h1. usage
+
+<pre><code>(function () {
+	var doIt = function (it) {
+		if (!it.happen) {
+			o.error('it didnt have a happen method!');
+		}
+		return it.happen();
+	};
+	doIt({});
+})();</code></pre>

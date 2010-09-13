@@ -7,7 +7,10 @@ var get_a_div = function () {
 }[o.call_once]();
 
 var my_div = get_a_div(), // returns a new div
-my_same_div = get_a_div(); // returns the same div again, as the function is called only once
+
+// returns the same div again,
+// as the function is called only once
+my_same_div = get_a_div();
 
 my_div === my_same_div; // true. 
 

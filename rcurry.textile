@@ -1,0 +1,2 @@
+like curry but bakes params to the end of arguments instead of to the beginning.
+be careful with this one.

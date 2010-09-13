@@ -1,7 +1,7 @@
-h1. usage
+unique returns an array with only the unique elements.
+uses indexOf internally.
 
 <pre><code>(function () {
 	[1,1,1,2,2,3,4,5][o.unique]();
 	// returns a new array: [1,2,3,4,5]
-	// watch out with objects tho, as those have identity. also this uses === so no implicit type convershun will happen
 })();</code></pre>

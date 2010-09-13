@@ -18,7 +18,8 @@ h1. usage
 		name: 'Roy'
 	};
 
-	// a function that returns the name of the object it belongs to. only it doesnt belong to an object!
+	// a function that returns the name of the object it belongs to. 
+	// only it doesnt belong to an object!
 	var getName = function () {
 		return this.name;
 	};

@@ -1,3 +1,5 @@
+before lives on the function prototype. call it passing another function. it returns a function that wraps the first function with the second. if the second function returns truthy, the first function is called.
+
 before is best explained by code:
 
 <pre><code>(function () {
@@ -14,5 +16,3 @@ var submit_the_form = function () {
 submit_the_form();
 
 })();</code></pre>
-
-before lives on the function prototype. call it passing another function. it returns a function that wraps the first function with the second. if the second function returns truthy, the first function is called.

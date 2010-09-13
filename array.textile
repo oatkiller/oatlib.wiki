@@ -1,6 +1,8 @@
-h1. array
+h1. description
 
-h2. usage
+use array to get an array from the arguments variable that functions create.
+
+h1. usage
 
 <pre>
 <code>var myFn = function () {
@@ -19,3 +21,7 @@ h2. usage
 myFn('a','b','c');
 </code>
 </pre>
+
+h1. details
+
+use array to get an array from an array-like object. that is, pass array an object that has properties from 0 through its length - 1, and a length property. array will return an array with the same properties. this function uses Array.prototype.slice (which is a generic) to efficiently create this.

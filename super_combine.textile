@@ -1,0 +1,1 @@
+super_combine is like [[combine]] except that it will copy properties that aren't instance properties. in other words, it copies properties that an object has from its prototype

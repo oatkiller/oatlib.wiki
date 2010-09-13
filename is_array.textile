@@ -1,0 +1,18 @@
+is_array returns true if its argument is an array, false otherwise. 
+
+<pre><code>(function () {
+
+o.is_array([]); // true
+o.is_array({}); // false
+
+// false
+o.is_array({
+	'0': 'a',
+	'1': 'b',
+	length: 2
+});
+
+})();</code></pre>
+
+note:
+this is only effective on arrays created in a window that has is_array included. in otherwords, if an array is created in an iframe that doenst include is_array, that array wont be detected properly by is_array

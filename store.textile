@@ -2,7 +2,8 @@ store is a function oatlib uses to store methods on global prototypes.
 
 <pre><code>(function () {
 
-	// create Number.prototype.double, but use namespacing, and store a take form of the same fn
+	// create Number.prototype.double, but use namespacing, 
+	// and store a take form of the same fn
 	o.store(Number,'double',function () {
 		return this * 2;
 	});

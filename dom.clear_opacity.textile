@@ -1,0 +1,8 @@
+use clear opacity to remove the javascript set opacity value for an element. for example, use this after hijacking an elements opacity for a fade effect.
+
+<pre><code>(function () {
+
+o.dom.set_opacity(document.body,1); // the body is really hard to see now
+o.dom.clear_opacity(document.body); // now its quite visible again
+
+})();</code></pre>

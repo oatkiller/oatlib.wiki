@@ -1,4 +1,6 @@
-does the same as [[dom.fragment]] accept you pass it one node and get back a single node instead of a documentFragment
+does the same as [[dom.fragment]] accept you pass it one node and get back a single node instead of a documentFragment.
+
+*don't use with tables*
 
 <pre><code>(function () {
 	

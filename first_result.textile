@@ -5,6 +5,10 @@ first_result is similar to find. the difference is that find returns the element
 <pre><code>(function () {
 
 // get a number
-['blah','ducks','3','woot'][o.first_result](function (n) {return parseFloat(n);}); // returns 3
+
+// returns 3
+['blah','ducks','3','woot'][o.first_result](function (n) {
+	return parseFloat(n);
+}); 
 
 })();</code></pre>

@@ -1,0 +1,8 @@
+h1. usage
+
+<pre><code>(function () {
+	[1,2,3,4][o.find](function (i) {
+		return i % 2;
+	});
+	// returns a new array [1,3];
+})();</code></pre>

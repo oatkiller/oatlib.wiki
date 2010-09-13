@@ -29,3 +29,10 @@ myFn('a','b','c');
 h1. details
 
 use array to get an array from an array-like object. that is, pass array an object that has properties from 0 through its length - 1, and a length property. array will return an array with the same properties. this function uses Array.prototype.slice (which is a generic) to efficiently create this.
+
+h1. more
+
+this uses slice as a generic:
+
+* more about generics: "mdcs page on array, which has a section listing generics and a breif description":https://developer.mozilla.org/en/Core_JavaScript_1.5_Reference/Global_Objects/Array#Methods
+* more about slice: "mdcs page on slice":https://developer.mozilla.org/En/Core_JavaScript_1.5_Reference/Global_Objects/Array/Slice

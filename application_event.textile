@@ -25,10 +25,10 @@ you can also use the events multi_subscribe fn
 	});
 	my_event.fire({
 		type: 'start',
-		data: 'this whole obj will be passed to the function you subscribed to start'
+		data: 'this obj will be passed to the fn you subscribed to start'
 	});
 	my_event.fire({
 		type: 'finish',
-		data: 'this whole obj will be passed to the function you subscribed to finish'
+		data: 'this obj will be passed to the fn you subscribed to finish'
 	});
 })();</code></pre>

@@ -1,13 +1,36 @@
-h1. how to build
+h1. download oatlib
 
-you'll need java and ruby and rake and sprockets.
-have java and ruby in your path.
-go to the root of oatlib source and
+oatlib uses sprockets for dependency managemnt, and i like to create custom versions of oatlib which include the exact functions i need. this is why oatlib is split into hundreds of files. for now you can just go to downloads and download oatlib.debug.js. when you've finished the code for your project you can build a version of oatlib that doesn't have anything thats unnecessary.
 
-<pre><code>$ rake</code></pre>
+h1. include oatlib in your pages
 
-that will build all the source. build tests for all the source, and a minify the source (minifying will also check syntax as a side effect).
+<pre><code>
 
-open dist/tests/index.html in a browser. check that all unit tests pass.
+...
+<!-- oatlib goes right before the closing body tag of your site. 
+it will work if you put it other places, but i don't use any of 
+that onDomContentLoaded type stuff. -->
 
-copy oatlib.debug.js to your development environment. begin building things using oatlib.
+<script src="/path/to/oatlib.debug.js"></script>
+</body>
+...
+
+</code></pre>
+
+h1. now write some code using oatlib
+
+<pre><code>(function () {
+
+// you need to get a reference to oatlib. 
+// there is a global oatlib object, but its 
+//	a non-colliding property of the global object
+// so always type this at the beginning of your js
+
+var o = window['http://oatlab.com/oatlib/v2'];
+
+// now you can do stuff with oatlib
+
+var my_fragment = o.dom.fragment('<h1>oatlib is the indomitable javascript library</h1>');
+o.dom.prepend_child(document.body,my_fragment);
+
+})();</code></pre>

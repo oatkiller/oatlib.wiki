@@ -1,14 +1,14 @@
 Find acts on an object or array. it iterates over each element, testing them with a fn you provide. find returns the first element that passes the test:
 
 <pre><code>(function () {
-	// find the tea object
-	[
+// find the tea object
+[
 	{name: 'apple', type: 'fruit'},
 	{name: 'banana', type: 'fruit'},
 	{name: 'lemonade', type: 'beverage'},
 	{name: 'tea', type: 'beverage'}
-	][o.find](function (edible) {
-		return edible.name === 'tea';
-	});
-	// returns {name: 'tea', type: 'beverage'}
+][o.find](function (edible) {
+	return edible.name === 'tea';
+});
+// returns {name: 'tea', type: 'beverage'}
 })();</code></pre>

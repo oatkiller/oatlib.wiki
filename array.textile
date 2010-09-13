@@ -1,0 +1,21 @@
+h1. array
+
+h2. usage
+
+<pre>
+<code>var myFn = function () {
+
+    // all functions get a var called arguments made for them. arguments looks like an array, but isnt. it has properties number 0 through (its length - 1) and a length property. but it doesnt have the methods arrays have, like push or concat
+    var args = arguments; 
+
+    // use the array function to get an array from that array-like object
+    var array_of_args = o.array(arguments);
+
+    // now that you have an actual array, you can use the push method on it (all arrays get a push method)
+    array_of_args.push('d');
+
+    arguments.push('e') // throws an error!
+};
+myFn('a','b','c');
+</code>
+</pre>

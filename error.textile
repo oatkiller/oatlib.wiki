@@ -5,9 +5,13 @@ save bytes when throwing basic errors
 h1. usage
 
 <pre><code>(function () {
+	// create a symbol. $error will get crunched to some one or two letters by yui compressor
+	var $error = 'error';
+	
 	var doIt = function (it) {
 		if (!it.happen) {
-			o.error('it didnt have a happen method!');
+			// $error will get crunched to one or two letters by yui compressor
+			o[$error]('it didnt have a happen method!');
 		}
 		return it.happen();
 	};

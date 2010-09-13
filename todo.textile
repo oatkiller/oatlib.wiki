@@ -1,2 +1,5 @@
+# improve the rake symbolize function so it considers string literals for symbolization as well as property nams
+# improve the rake tasks so they can add requires directives based on references found in fiels
+# improve the rake tasks so they can convert o.dom.remove to $$_dom_remove when found
 # inspect how closures etc are working
 # step through the entire unit test

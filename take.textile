@@ -1,0 +1,14 @@
+h1. description
+
+take takes a function that operates on its execution context and returns a function which operates on its first parameter.
+
+h1. usage
+
+<pre><code>(function () {
+	
+	// Array.prototype.join joins an array. used like [1,2,3].join(' ') === '1 2 3'
+	var join = o.take(Array.prototype.join);
+	
+	join([1,2,3],' ') // returns '1 2 3'. now the array is passed as the first param. 
+	
+})();</code></pre>

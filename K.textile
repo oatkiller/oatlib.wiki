@@ -1,0 +1,5 @@
+K is a function that returns the first argument it's called with. Use this function as a default in functions where sub functions are defined conditionally.
+
+<pre><code>(function () {
+	K(1); // 1
+</code></pre>

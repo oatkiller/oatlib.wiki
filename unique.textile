@@ -2,6 +2,8 @@ unique returns an array with only the unique elements.
 uses indexOf internally.
 
 <pre><code>(function () {
-	[1,1,1,2,2,3,4,5][o.unique]();
-	// returns a new array: [1,2,3,4,5]
+
+[1,1,1,2,2,3,4,5][o.unique]();
+// returns a new array: [1,2,3,4,5]
+
 })();</code></pre>

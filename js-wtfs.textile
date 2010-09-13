@@ -19,10 +19,18 @@ var how_many_iterations_and_members = function (obj) {
 };
 
 var data = how_many_iterations_and_members({'0': undefined, '1': undefined, '2': undefined});
-Assert.areSame(3,data.member_count,'shouldve found 3 members in the obj'); // true in ie
-Assert.areSame(3,data.iteration_count,'shouldve iterated a total of 3 times, since this obj should have nothing in its prototype (kinda)'); // true in ie
+// true in ie
+Assert.areSame(3,data.member_count,'shouldve found 3 members in the obj');
+
+// true in ie
+Assert.areSame(3,data.iteration_count,'shouldve iterated a total of 3 times, since this obj should have nothing in its prototype (kinda)');
 
 var data = how_many_iterations_and_members([undefined,undefined,undefined]);;
-Assert.areSame(3,data.member_count,'it shouldve found 3 members in the arrray'); // false in ie, finds 0
-Assert.isTrue(data.iteration_count > how_many_iterations_and_members([]).iteration_count,'it shouldve iterated more than just the same amount it would in an empty array'); // false in ie, it doesnt event iterate over these in a for (propertyname in obj) loop
+
+// false in ie, finds 0
+Assert.areSame(3,data.member_count,'it shouldve found 3 members in the arrray'); 
+
+// false in ie, it doesnt event iterate over these in a for (propertyname in obj) loop
+Assert.isTrue(data.iteration_count > how_many_iterations_and_members([]).iteration_count,'it shouldve iterated more than just the same amount it would in an empty array'); 
+
 })();</code></pre>

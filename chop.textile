@@ -6,9 +6,9 @@ h1. usage
 
 <pre>
 <code>(function () {
-	var myRa = [1,2,3];
-	myRa.length; // returns 3
-	myRa[o.chop](); // returns myRa (which is now: [1,2])
-	myRa.length; // returns 2
+	var my_ra = [1,2,3];
+	my_ra.length; // returns 3
+	my_ra[o.chop](); // returns my_ra (which is now: [1,2])
+	my_ra.length; // returns 2
 })();</code>
 </pre>

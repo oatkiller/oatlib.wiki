@@ -1,8 +1,4 @@
-h1. description
-
 pass mask an object. it returns a new object with the passed object in its prototype
-
-h1. usage
 
 <pre><code>(function () {
 

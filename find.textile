@@ -7,7 +7,7 @@ h1. usage
 	{name: 'lemonade', type: 'beverage'},
 	{name: 'tea', type: 'beverage'}
 	][o.find](function (edible) {
-		return edible.type === 'fruit';
+		return edible.name === 'tea';
 	});
-	// returns a new array [{name: 'apple', type: 'fruit'},{name: 'banana', type: 'fruit'}];
+	// returns {name: 'tea', type: 'beverage'}
 })();</code></pre>

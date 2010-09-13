@@ -1,0 +1,14 @@
+h1. description
+
+remove the last element from an array. return the array
+
+h1. usage
+
+<pre>
+<code>(function () {
+var myRa = [1,2,3];
+myRa.length; // returns 3
+myRa[o.chop](); // returns myRa (which is now: [1,2])
+myRa.length; // returns 2
+})();</code>
+</pre>

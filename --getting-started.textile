@@ -5,7 +5,6 @@ oatlib uses sprockets for dependency managemnt, and i like to create custom vers
 h1. include oatlib in your pages
 
 <pre><code>
-
 ...
 <!-- oatlib goes right before the closing body tag of your site. 
 it will work if you put it other places, but i don't use any of 
@@ -14,7 +13,6 @@ that onDomContentLoaded type stuff. -->
 <script src="/path/to/oatlib.debug.js"></script>
 </body>
 ...
-
 </code></pre>
 
 h1. now write some code using oatlib
@@ -30,7 +28,8 @@ var o = window['http://oatlab.com/oatlib/v2'];
 
 // now you can do stuff with oatlib
 
-var my_fragment = o.dom.fragment('<h1>oatlib is the indomitable javascript library</h1>');
+// create a new fragment
+var my_fragment = o.dom.fragment('<h1>oatlib is the indomitable javascript library</h1><p>fragments are a great feature you probably dont use</p>');
 o.dom.prepend_child(document.body,my_fragment);
 
 })();</code></pre>

@@ -1,0 +1,7 @@
+does the same as [[dom.fragment]] accept you pass it one node and get back a single node instead of a documentFragment
+
+<pre><code>(function () {
+	
+var my_div = o.dom.node('<div id="my_div"><a href="#" title="my link">asdf</a>blah </div>'); // returns the div
+	
+})();</code></pre>

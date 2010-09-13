@@ -15,5 +15,6 @@ This is a simple construct for event driven programming.
 		var key = o.dom.event.get_key(e).key;
 		key && my_event.fire(key);
 	});
-})();</code></pre>
+
 	
+})();</code></pre>
